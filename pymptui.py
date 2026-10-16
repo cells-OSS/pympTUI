@@ -6,7 +6,7 @@ import sys
 import shutil
 import curses
 
-__version__ = "v2.0"
+__version__ = "v1.1"
 
 
 def get_latest_release_tag():
